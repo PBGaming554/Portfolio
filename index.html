@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piyush Biswas | Full Stack Developer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">  
+</head>
+<!-- Loading Animation -->
+<div class="loading-screen" id="loadingScreen">
+    <div class="loader"></div>
+    <p>Loading...</p>
+</div>
+
+<!-- Your main content (hidden initially) -->
+<div class="main-content" id="mainContent">
+    <!-- Your existing website content goes here -->
+</div>
+    <!-- Interactive Background Elements -->
+    <div class="interactive-bg"></div>
+    <div class="floating-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+    <div class="mouse-follower"></div>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">
+                    <img src="piyushPhoto.jpg" alt="Piyush Biswas" class="logo-img">
+                    Piyush<span>Biswas</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <!-- Hero Section with Particles Scatter Animation -->
+<section id="home" class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <h1>Piyush Biswas</h1>
+            <h2>Full Stack Developer</h2>
+            <p>I create elegant, functional web applications using modern technologies like HTML, CSS, JavaScript, and Node.js. Passionate about clean code and user experience.</p>
+            <div>
+                <a href="#projects" class="btn">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Get In Touch</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="particles-container" id="particlesContainer">
+                <div class="particles-photo" id="particlesPhoto">
+                    <img src="piyushPhoto.jpg" alt="Piyush Biswas" class="particles-img">
+                    <div class="particles-overlay">
+                        <div class="particles-tech">
+                            <i class="fab fa-html5"></i>
+                            <i class="fab fa-css3-alt"></i>
+                            <i class="fab fa-js-square"></i>
+                            <i class="fab fa-react"></i>
+                            <i class="fab fa-node-js"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="particles-canvas" id="particlesCanvas"></div>
+            </div>
+            <div class="hero-status">
+                <span class="status-dot"></span>
+                <span class="status-text">Code • Create • Innovate</span>
+            </div>
+        </div>
+    </div>
+    <div class="hero-bg"></div>
+</section>
+
+    <!-- About Section -->
+    <!-- About Section -->
+<!-- About Section - Image with Glitch Effect -->
+<section id="about" class="about">
+    <div class="container">
+        <div class="section-title">
+            <h2>About Me</h2>
+            <p>Get to know more about my skills, experience, and passion for web development</p>
+        </div>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Hello! I'm Piyush, a passionate WEB DEVELOPER & ECE GRADUATE</h3>
+                <p>I specialize in creating dynamic, responsive websites and web applications. With expertise in both front-end and back-end technologies, I bring ideas to life with clean, efficient code.</p>
+                <p>My journey in web development started several years ago, and I've been constantly learning and adapting to new technologies ever since. I believe in creating solutions that are not only functional but also provide an excellent user experience.</p>
+                
+                <div class="skills-container">
+                    <div class="skill-item">
+                        <div class="skill-logo">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <span class="skill-name">HTML5</span>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-logo">
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                        <span class="skill-name">CSS3</span>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-logo">
+                            <i class="fab fa-js-square"></i>
+                        </div>
+                        <span class="skill-name">JavaScript</span>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-logo">
+                            <i class="fab fa-node-js"></i>
+                        </div>
+                        <span class="skill-name">Node.js</span>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-logo">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <span class="skill-name">Express.js</span>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-logo">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <span class="skill-name">MongoDB</span>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-logo">
+                            <i class="fab fa-react"></i>
+                        </div>
+                        <span class="skill-name">React</span>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-logo">
+                            <i class="fab fa-git-alt"></i>
+                        </div>
+                        <span class="skill-name">Git</span>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-logo">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <span class="skill-name">Responsive Design</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <div class="glitch-container">
+                    <div class="glitch-profile" id="glitchProfile">
+                        <img src="pclap.jpg" alt="Piyush Biswas" class="glitch-img">
+                        <div class="glitch-layers">
+                            <div class="glitch-layer"></div>
+                            <div class="glitch-layer"></div>
+                            <div class="glitch-layer"></div>
+                        </div>
+                        <div class="glitch-overlay">
+                            <div class="tech-stack">
+                                <i class="fab fa-html5"></i>
+                                <i class="fab fa-css3-alt"></i>
+                                <i class="fab fa-js-square"></i>
+                                <i class="fab fa-react"></i>
+                                <i class="fab fa-node-js"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="glitch-text"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Projects Section with Tabs - ALL YOUR PROJECTS ARE HERE -->
+    <!-- Projects Section with Images -->
+<!-- Projects Section with Images and Links -->
+<section id="projects" class="projects">
+    <div class="container">
+        <div class="section-title">
+            <h2>My Projects</h2>
+            <p>Explore my work across different technologies and categories</p>
+        </div>
+        
+        <div class="tabs-container">
+            <div class="tabs-header">
+                <button class="tab-btn active" data-tab="web">Web Applications</button>
+                <button class="tab-btn" data-tab="mobile">Mobile Apps</button>
+                <button class="tab-btn" data-tab="ecommerce">E-Commerce</button>
+                <button class="tab-btn" data-tab="tools">Developer Tools</button>
+            </div>
+            
+            <div class="tab-content active" id="web-tab">
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="project-taskmanager.jpg" alt="Task Management App" class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/yourusername/task-manager" class="project-link" target="_blank">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://taskmanager-demo.com" class="project-link" target="_blank">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Task Management App</h3>
+                            <p>A collaborative task management application with real-time updates, team assignments, and progress tracking.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">Socket.io</span>
+                                <span class="tech-tag">MongoDB</span>
+                            </div>
+                            <div class="project-links-bottom">
+                                <a href="https://github.com/yourusername/task-manager" class="btn-link" target="_blank">
+                                    <i class="fab fa-github"></i> View Code
+                                </a>
+                                <a href="https://taskmanager-demo.com" class="btn-link btn-primary" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="project-restaurant.jpg" alt="Restaurant Finder" class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/yourusername/restaurant-finder" class="project-link" target="_blank">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://restaurantfinder-demo.com" class="project-link" target="_blank">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Restaurant Finder</h3>
+                            <p>A location-based web app that helps users discover nearby restaurants with reviews, ratings, and filtering options.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">API Integration</span>
+                            </div>
+                            <div class="project-links-bottom">
+                                <a href="https://github.com/yourusername/restaurant-finder" class="btn-link" target="_blank">
+                                    <i class="fab fa-github"></i> View Code
+                                </a>
+                                <a href="https://restaurantfinder-demo.com" class="btn-link btn-primary" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="project-analytics.jpg" alt="Analytics Dashboard" class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/yourusername/analytics-dashboard" class="project-link" target="_blank">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://analytics-demo.com" class="project-link" target="_blank">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Analytics Dashboard</h3>
+                            <p>A comprehensive analytics dashboard with data visualization, reporting tools, and customizable widgets.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">D3.js</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                            </div>
+                            <div class="project-links-bottom">
+                                <a href="https://github.com/yourusername/analytics-dashboard" class="btn-link" target="_blank">
+                                    <i class="fab fa-github"></i> View Code
+                                </a>
+                                <a href="https://analytics-demo.com" class="btn-link btn-primary" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="mobile-tab">
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="project-fitness.jpg" alt="Fitness Tracker" class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/yourusername/fitness-tracker" class="project-link" target="_blank">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://fitness-tracker-demo.com" class="project-link" target="_blank">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Fitness Tracker</h3>
+                            <p>A mobile app for tracking workouts, nutrition, and progress with personalized recommendations.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React Native</span>
+                                <span class="tech-tag">Firebase</span>
+                                <span class="tech-tag">Redux</span>
+                            </div>
+                            <div class="project-links-bottom">
+                                <a href="https://github.com/yourusername/fitness-tracker" class="btn-link" target="_blank">
+                                    <i class="fab fa-github"></i> View Code
+                                </a>
+                                <a href="https://fitness-tracker-demo.com" class="btn-link btn-primary" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="project-language.jpg" alt="Language Learning App" class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/yourusername/language-app" class="project-link" target="_blank">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://language-app-demo.com" class="project-link" target="_blank">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Language Learning App</h3>
+                            <p>An interactive mobile application for learning new languages with gamified lessons and progress tracking.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Flutter</span>
+                                <span class="tech-tag">Dart</span>
+                                <span class="tech-tag">SQLite</span>
+                            </div>
+                            <div class="project-links-bottom">
+                                <a href="https://github.com/yourusername/language-app" class="btn-link" target="_blank">
+                                    <i class="fab fa-github"></i> View Code
+                                </a>
+                                <a href="https://language-app-demo.com" class="btn-link btn-primary" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="ecommerce-tab">
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="project-ecommerce.jpg" alt="E-Commerce Platform" class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/yourusername/ecommerce-platform" class="project-link" target="_blank">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://ecommerce-demo.com" class="project-link" target="_blank">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>E-Commerce Platform</h3>
+                            <p>A full-stack e-commerce solution with user authentication, product catalog, shopping cart, and payment integration.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">Express</span>
+                                <span class="tech-tag">MongoDB</span>
+                                <span class="tech-tag">React</span>
+                            </div>
+                            <div class="project-links-bottom">
+                                <a href="https://github.com/yourusername/ecommerce-platform" class="btn-link" target="_blank">
+                                    <i class="fab fa-github"></i> View Code
+                                </a>
+                                <a href="https://ecommerce-demo.com" class="btn-link btn-primary" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="project-inventory.jpg" alt="Inventory Management" class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/yourusername/inventory-management" class="project-link" target="_blank">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://inventory-demo.com" class="project-link" target="_blank">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Inventory Management</h3>
+                            <p>A comprehensive inventory management system for small businesses with reporting and analytics.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">PHP</span>
+                                <span class="tech-tag">MySQL</span>
+                                <span class="tech-tag">Bootstrap</span>
+                            </div>
+                            <div class="project-links-bottom">
+                                <a href="https://github.com/yourusername/inventory-management" class="btn-link" target="_blank">
+                                    <i class="fab fa-github"></i> View Code
+                                </a>
+                                <a href="https://inventory-demo.com" class="btn-link btn-primary" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="tools-tab">
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="project-formatter.jpg" alt="Code Formatter" class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/yourusername/code-formatter" class="project-link" target="_blank">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://formatter-demo.com" class="project-link" target="_blank">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Code Formatter</h3>
+                            <p>A developer tool for formatting code in multiple languages with customizable style options.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">CLI</span>
+                            </div>
+                            <div class="project-links-bottom">
+                                <a href="https://github.com/yourusername/code-formatter" class="btn-link" target="_blank">
+                                    <i class="fab fa-github"></i> View Code
+                                </a>
+                                <a href="https://formatter-demo.com" class="btn-link btn-primary" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="project-api.jpg" alt="API Testing Tool" class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/yourusername/api-tester" class="project-link" target="_blank">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://api-tester-demo.com" class="project-link" target="_blank">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>API Testing Tool</h3>
+                            <p>A comprehensive tool for testing REST APIs with request building, response validation, and automation.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">Electron</span>
+                                <span class="tech-tag">React</span>
+                            </div>
+                            <div class="project-links-bottom">
+                                <a href="https://github.com/yourusername/api-tester" class="btn-link" target="_blank">
+                                    <i class="fab fa-github"></i> View Code
+                                </a>
+                                <a href="https://api-tester-demo.com" class="btn-link btn-primary" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Get In Touch</h2>
+                <p>Feel free to reach out if you're looking for a developer, have a question, or just want to connect</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Email</h3>
+                            <p>piyalikly19@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Phone</h3>
+                            <p>+91 93303 03554</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Location</h3>
+                            <p>Kalyani, India</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" class="form-control" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <!-- Footer Section -->
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-brand">
+                        <div class="footer-logo">Piyush<span>Biswas</span></div>
+                    </div>
+                    <p class="footer-desc">Crafting digital experiences with modern technologies. Passionate about clean code, user experience, and innovative solutions.</p>
+                    <div class="social-links">
+                        <a href="https://github.com/PBGaming554" target="_blank" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/piyush-biswas-541822312" target="_blank" title="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://twitter.com/piyush_biswas" target="_blank" title="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://www.instagram.com/pb_gaming__554/" target="_blank" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>           
+            <div class="footer-bottom">
+                <div class="copyright">
+                <p>&copy; 2023 Piyush Biswas. All Rights Reserved.</p>
+                </div>
+                <div class="footer-credits">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+
+        mobileMenu.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            mobileMenu.querySelector('i').classList.toggle('fa-times');
+            mobileMenu.querySelector('i').classList.toggle('fa-bars');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                mobileMenu.querySelector('i').classList.add('fa-bars');
+                mobileMenu.querySelector('i').classList.remove('fa-times');
+            });
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Contact form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! I will get back to you soon.');
+            this.reset();
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Tab functionality
+        document.querySelectorAll('.tab-btn').forEach(button => {
+            button.addEventListener('click', () => {
+                // Remove active class from all buttons and content
+                document.querySelectorAll('.tab-btn').forEach(btn => {
+                    btn.classList.remove('active');
+                });
+                document.querySelectorAll('.tab-content').forEach(content => {
+                    content.classList.remove('active');
+                });
+                
+                // Add active class to clicked button
+                button.classList.add('active');
+                
+                // Show corresponding content
+                const tabId = button.getAttribute('data-tab');
+                document.getElementById(`${tabId}-tab`).classList.add('active');
+            });
+        });
+
+        // Mouse follower effect
+        document.addEventListener('mousemove', (e) => {
+            const follower = document.querySelector('.mouse-follower');
+            follower.style.left = e.clientX + 'px';
+            follower.style.top = e.clientY + 'px';
+        });
+
+        // Add parallax effect to floating shapes
+        document.addEventListener('mousemove', (e) => {
+            const shapes = document.querySelectorAll('.shape');
+            const mouseX = e.clientX / window.innerWidth;
+            const mouseY = e.clientY / window.innerHeight;
+            
+            shapes.forEach((shape, index) => {
+                const speed = (index + 1) * 0.5;
+                const x = (mouseX * speed * 100) - 50;
+                const y = (mouseY * speed * 100) - 50;
+                
+                shape.style.transform = `translate(${x}px, ${y}px) rotate(${mouseX * 180}deg)`;
+            });
+        });
+        // Add this to your existing JavaScript
+// Interactive Glitch Effect
+const glitchProfile = document.getElementById('glitchProfile');
+
+glitchProfile.addEventListener('mouseenter', function() {
+    this.style.animation = 'none';
+    setTimeout(() => {
+        this.style.animation = 'glitch-hover 0.3s ease';
+    }, 10);
+});
+
+glitchProfile.addEventListener('mouseleave', function() {
+    this.style.animation = 'none';
+});
+
+// Random glitch effect every 10 seconds
+setInterval(() => {
+    if (!glitchProfile.matches(':hover')) {
+        glitchProfile.style.animation = 'glitch-animation-1 0.5s ease';
+        setTimeout(() => {
+            glitchProfile.style.animation = 'none';
+        }, 500);
+    }
+}, 10000);
+    </script>
+</body>
+</html>
